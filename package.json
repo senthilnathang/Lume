@@ -30,7 +30,7 @@
     }
   },
   "devDependencies": {
-    "globals": "^17.6.0",
-    "turbo": "^2.0.0"
+    "globals": "^17.15.1",
+    "turbo": "^2.11.17"
   }
 }
